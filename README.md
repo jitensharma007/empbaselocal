@@ -1,4 +1,4 @@
-mployee Management API (Spring Boot)
+Employee Management API (Spring Boot)
 
 A simple Spring Boot REST API for managing Employees using an in-memory repository (List<EmployeeDto>).
 The project demonstrates:
